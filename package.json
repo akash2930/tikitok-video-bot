@@ -1,0 +1,20 @@
+{
+  "name": "whatsapp-tiktok-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp TikTok Auto-Poster Bot using Baileys",
+  "type": "module",
+  "main": "tiktok.mjs",
+  "scripts": {
+    "start": "node tiktok.mjs",
+    "dev": "node --watch tiktok.mjs",
+    "pm2": "pm2 start tiktok.mjs --name tiktok-bot --interpreter node"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^6.7.16",
+    "pino": "^9.4.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
